@@ -42,7 +42,7 @@ def current_user():
     if not session:
         return None
     if session.get('guest') and PUBLIC_DEMO:
-        return {'username': 'guest', 'role': 'viewer', 'active': 1}
+        return {'username': 'guest', 'role': 'viewer', 'active': 1, 'guest': True}
     if session.get('guest'):
         st.session_state.clear()
         return None
@@ -57,7 +57,7 @@ user = current_user()
 if not user:
     st.title('HireSense AI — sign in')
     if PUBLIC_DEMO:
-        st.write('Reviewers can look around without an account. Guests cannot upload files or change records.')
+        st.write('Reviewers can look around without an account. Guests can try a resume upload; nothing is saved.')
         if st.button('Explore the demo as a guest', type='primary'):
             st.session_state['auth'] = {'guest': True}
             st.rerun()
@@ -93,13 +93,16 @@ with st.sidebar:
     st.title('Navigation')
     pages = ['Overview','Rank Candidates','Upload Resumes','Talent Pool Insights','Candidate Match Lab','Recruitment CRM','Job Intelligence','Resume Parser','Model Evaluation','Supervised ML Lab','About & Methodology','Administration']
     needs = {'Upload Resumes': 'process_resumes', 'Recruitment CRM': 'manage_candidates', 'Administration': 'manage_users'}
-    page=st.radio('Choose workspace', [p for p in pages if allowed(needs.get(p, 'view'))])
+    def can_open(p):
+        # Guests may try the upload page; that page saves nothing for them.
+        return allowed(needs.get(p, 'view')) or (p == 'Upload Resumes' and bool(user.get('guest')))
+    page=st.radio('Choose workspace', [p for p in pages if can_open(p)])
     st.caption(f"Signed in as {user['username']} ({user['role']})")
     if st.button('Sign out'):
         audit('logout')
         st.session_state.clear()
         st.rerun()
-    if user['username'] != 'guest':
+    if not user.get('guest'):
         with st.expander('Change my password'):
             with st.form('own_password', clear_on_submit=True):
                 old = st.text_input('Current password', type='password')
@@ -117,7 +120,7 @@ with st.sidebar:
                             st.error(str(exc))
     st.caption('Educational prototype • Synthetic dataset')
 
-if not allowed(needs.get(page, 'view')):  # second check behind the menu filter
+if not can_open(page):  # second check behind the menu filter
     st.error('You do not have access to this page.')
     st.stop()
 
@@ -136,4 +139,5 @@ VIEWS = {
     'About & Methodology': about_methodology,
 }
 VIEWS[page].render({'resumes': resumes, 'jobs': jobs, 'aliases': aliases,
-                    'get_all_jobs': get_all_jobs, 'allowed': allowed, 'audit': audit})
+                    'get_all_jobs': get_all_jobs, 'allowed': allowed, 'audit': audit,
+                    'guest': bool(user.get('guest'))})
