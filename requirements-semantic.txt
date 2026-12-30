@@ -1,0 +1,1 @@
+# Optional transformer embedding backend. Install only when semantic mode is desired.\nsentence-transformers>=3.0,<6\n

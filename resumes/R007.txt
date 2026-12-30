@@ -1,0 +1,4 @@
+Anonymous candidate R007
+Relevant experience: 0 years
+Skills: python, sql, statistics.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.

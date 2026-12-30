@@ -1,0 +1,4 @@
+Anonymous candidate R006
+Relevant experience: 4 years
+Skills: html, excel, sql.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.

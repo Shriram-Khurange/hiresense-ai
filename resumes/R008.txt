@@ -1,0 +1,4 @@
+Anonymous candidate R008
+Relevant experience: 1 years
+Skills: python, linux, networking, statistics, docker, css, excel.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.

@@ -1,0 +1,121 @@
+resume_id,text,split
+R001,"Anonymous candidate R001
+Relevant experience: 5 years
+Skills: sql, python, linux.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R002,"Anonymous candidate R002
+Relevant experience: 7 years
+Skills: javascript, html, react, python.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R003,"Anonymous candidate R003
+Relevant experience: 5 years
+Skills: javascript, linux, html, python, docker, sql.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R004,"Anonymous candidate R004
+Relevant experience: 6 years
+Skills: networking, react, linux, excel, sql.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R005,"Anonymous candidate R005
+Relevant experience: 7 years
+Skills: html, python, aws.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R006,"Anonymous candidate R006
+Relevant experience: 4 years
+Skills: html, excel, sql.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R007,"Anonymous candidate R007
+Relevant experience: 0 years
+Skills: python, sql, statistics.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R008,"Anonymous candidate R008
+Relevant experience: 1 years
+Skills: python, linux, networking, statistics, docker, css, excel.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R009,"Anonymous candidate R009
+Relevant experience: 6 years
+Skills: css, python, docker.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R010,"Anonymous candidate R010
+Relevant experience: 4 years
+Skills: css, statistics, python, javascript.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R011,"Anonymous candidate R011
+Relevant experience: 7 years
+Skills: excel, react, python, linux.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R012,"Anonymous candidate R012
+Relevant experience: 7 years
+Skills: aws, linux, excel.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R013,"Anonymous candidate R013
+Relevant experience: 0 years
+Skills: react, excel, docker, css.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R014,"Anonymous candidate R014
+Relevant experience: 0 years
+Skills: python, excel, statistics.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R015,"Anonymous candidate R015
+Relevant experience: 1 years
+Skills: css, javascript, excel, sql, linux.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R016,"Anonymous candidate R016
+Relevant experience: 1 years
+Skills: aws, sql, statistics, javascript.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R017,"Anonymous candidate R017
+Relevant experience: 5 years
+Skills: sql, react, python, networking, excel.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R018,"Anonymous candidate R018
+Relevant experience: 4 years
+Skills: html, excel, css, react, networking.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",train
+R019,"Anonymous candidate R019
+Relevant experience: 0 years
+Skills: docker, python, html, statistics, sql.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",validation
+R020,"Anonymous candidate R020
+Relevant experience: 3 years
+Skills: excel, css, react.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",validation
+R021,"Anonymous candidate R021
+Relevant experience: 7 years
+Skills: javascript, python, excel, networking.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",validation
+R022,"Anonymous candidate R022
+Relevant experience: 4 years
+Skills: statistics, react, docker, excel.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",validation
+R023,"Anonymous candidate R023
+Relevant experience: 3 years
+Skills: html, aws, docker, networking, statistics.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",validation
+R024,"Anonymous candidate R024
+Relevant experience: 7 years
+Skills: react, linux, javascript, networking.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",validation
+R025,"Anonymous candidate R025
+Relevant experience: 0 years
+Skills: python, html, excel, docker, react.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",test
+R026,"Anonymous candidate R026
+Relevant experience: 6 years
+Skills: networking, javascript, css, excel, aws, linux, python.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",test
+R027,"Anonymous candidate R027
+Relevant experience: 5 years
+Skills: excel, aws, docker, sql, python, linux, javascript.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",test
+R028,"Anonymous candidate R028
+Relevant experience: 4 years
+Skills: networking, statistics, aws, sql, css.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",test
+R029,"Anonymous candidate R029
+Relevant experience: 0 years
+Skills: excel, aws, networking, sql, python, javascript.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",test
+R030,"Anonymous candidate R030
+Relevant experience: 6 years
+Skills: html, networking, statistics, docker, css, javascript.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.",test

@@ -1,0 +1,4 @@
+Anonymous candidate R010
+Relevant experience: 4 years
+Skills: css, statistics, python, javascript.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.

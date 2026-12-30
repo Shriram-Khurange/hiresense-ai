@@ -1,0 +1,4 @@
+Anonymous candidate R016
+Relevant experience: 1 years
+Skills: aws, sql, statistics, javascript.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.

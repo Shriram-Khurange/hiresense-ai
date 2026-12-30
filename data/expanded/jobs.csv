@@ -1,0 +1,11 @@
+job_id,title,required_skills,minimum_years,description
+J01,Data Analyst,python|sql|excel|statistics,2,"Data Analyst. Required skills: python, sql, excel, statistics. At least 2 years relevant experience."
+J02,Frontend Developer,react|javascript|html|css,2,"Frontend Developer. Required skills: react, javascript, html, css. At least 2 years relevant experience."
+J03,Platform Engineer,linux|docker|aws|networking,3,"Platform Engineer. Required skills: linux, docker, aws, networking. At least 3 years relevant experience."
+J04,Machine Learning Engineer,python|machine learning|pytorch|docker,3,"Machine Learning Engineer. Required skills: python, machine learning, pytorch, docker. At least 3 years relevant experience."
+J05,Backend Developer,java|postgresql|rest api|git,2,"Backend Developer. Required skills: java, postgresql, rest api, git. At least 2 years relevant experience."
+J06,Business Intelligence Analyst,sql|power bi|excel|data visualization,1,"Business Intelligence Analyst. Required skills: sql, power bi, excel, data visualization. At least 1 years relevant experience."
+J07,DevOps Engineer,kubernetes|terraform|jenkins|linux,4,"DevOps Engineer. Required skills: kubernetes, terraform, jenkins, linux. At least 4 years relevant experience."
+J08,Digital Marketing Specialist,seo|google analytics|content writing|excel,2,"Digital Marketing Specialist. Required skills: seo, google analytics, content writing, excel. At least 2 years relevant experience."
+J09,HR Executive,recruitment|onboarding|payroll|excel,2,"HR Executive. Required skills: recruitment, onboarding, payroll, excel. At least 2 years relevant experience."
+J10,Accountant,tally|gst|bookkeeping|excel,3,"Accountant. Required skills: tally, gst, bookkeeping, excel. At least 3 years relevant experience."

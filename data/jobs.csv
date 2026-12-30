@@ -1,0 +1,5 @@
+job_id,title,required_skills,minimum_years,description
+J1,Data Analyst,python|sql|excel|statistics,2,"Data Analyst. Build reliable systems, explain your decisions and collaborate. Required skills: python, sql, excel, statistics. At least 2 years relevant experience."
+J2,Frontend Developer,react|javascript|html|css,2,"Frontend Developer. Build reliable systems, explain your decisions and collaborate. Required skills: react, javascript, html, css. At least 2 years relevant experience."
+J3,Platform Engineer,linux|docker|aws|networking,3,"Platform Engineer. Build reliable systems, explain your decisions and collaborate. Required skills: linux, docker, aws, networking. At least 3 years relevant experience."
+J4,Analytics Engineer,python|sql|docker|statistics,3,"Analytics Engineer. Build reliable systems, explain your decisions and collaborate. Required skills: python, sql, docker, statistics. At least 3 years relevant experience."

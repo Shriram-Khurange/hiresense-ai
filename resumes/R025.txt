@@ -1,0 +1,4 @@
+Anonymous candidate R025
+Relevant experience: 0 years
+Skills: python, html, excel, docker, react.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.

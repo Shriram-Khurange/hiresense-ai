@@ -1,0 +1,4 @@
+Anonymous candidate R022
+Relevant experience: 4 years
+Skills: statistics, react, docker, excel.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.

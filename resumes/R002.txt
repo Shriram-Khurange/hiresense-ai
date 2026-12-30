@@ -1,0 +1,4 @@
+Anonymous candidate R002
+Relevant experience: 7 years
+Skills: javascript, html, react, python.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.

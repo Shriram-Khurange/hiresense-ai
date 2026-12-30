@@ -1,0 +1,1616 @@
+resume_id,text,split,traits
+E001,"Profile E001
+Worked for 1 years in a small team.
+Skills: HTML, Git.
+No experience with React yet.",train,negated_skill|variant_wording
+E002,"Candidate reference: E002
+1 years of experience in industry.
+Skills
+- Onboarding
+- MS Excel
+- Payroll
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E003,"Anonymous candidate E003
+Relevant experience: 6 years
+Skills: bookkeeping, Excel, Tally, GST.
+Projects
+Built a working project using Tally and bookkeeping, which reduced manual work by 30%.",train,variant_wording
+E004,"Candidate reference: E004
+Recent graduate.
+Skills
+- Payroll
+- hiring
+- SQL
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E005,"Profile E005
+Relevant experience: 6 months
+Day to day I work with bookkeeping and Tally and Excel and CSS and Rest Api and Content Writing.
+Projects
+Built a working project using Tally and CSS, which reduced manual work by 30%.",train,variant_wording
+E006,"Candidate reference: E006
+5 years of experience in industry.
+Day to day I work with PostgreSQL and Java and Git and Rest Api.
+Projects
+Built a working project using PostgreSQL and Rest Api and documented it for the team.",train,variant_wording
+E007,"Anonymous candidate E007
+Relevant experience: 6 years
+Skills: GST, bookkeeping, Tally, Kubernetes, PyTorch.
+Projects
+Built a working project using PyTorch and Kubernetes and documented it for the team.",train,variant_wording
+E008,"Profile E008
+Relevant experience: 3 years
+Skills
+- Excel
+- Tally
+- GST
+- Git
+- CSS
+- PyTorch
+Projects
+Built a working project using Git and Py Torch used by 50 users.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E009,"Anonymous candidate E009
+Relevant experience: 3 years
+Skills: Linux, Tally, Rest Api.
+Projects
+Built a working project using Rest Api and Tally used by 50 users.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E010,"Profile E010
+Worked for 3 years in a small team.
+Day to day I work with Tally and bookkeeping.",train,variant_wording
+E011,"Anonymous candidate E011
+6 months of experience in industry.
+Skills
+- CSS
+Projects
+Built a working project using CSS used by 50 users.",train,plain
+E012,"Profile E012
+Relevant experience: 8 years
+Skills: Java, Git, Postgres, Rest Api.
+Projects
+Built a working project using PostgreSQL and Git, which reduced manual work by 30%.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E013,"Profile E013
+Relevant experience: 6 months
+Skills: Excel, Content Writing, SEO.",train,variant_wording
+E014,"Anonymous candidate E014
+Relevant experience: 1 years
+Skills
+- building charts
+- MS Excel
+- SQL
+- Power BI
+- Statistics",train,variant_wording
+E015,"Profile E015
+2 years of experience in industry.
+Skills: SQL, Statistics, Excel, Python.
+Projects
+Built a working project using Python and Excel and documented it for the team.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E016,"Profile E016
+6 years of experience in industry.
+Day to day I work with Onboarding and Excel and Payroll and recruitment and Python and Java.",train,variant_wording
+E017,"Profile E017
+Relevant experience: 3 years
+Skills: Jenkins, Terraform, Linux, Kubernetes, Payroll.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E018,"Anonymous candidate E018
+Relevant experience: 1 years
+Skills
+- CSS
+- HTML
+- React.js
+- Networking
+- Kubernetes
+- Google Analytics",train,variant_wording
+E019,"Profile E019
+Relevant experience: 6 years
+Skills: Excel, recruitment, Onboarding, GST, SEO, Google Analytics.
+Projects
+Built a working project using SEO and GST and documented it for the team.",train,variant_wording
+E020,"Profile E020
+Worked for 2 years in a small team.
+Skills
+- Tally
+- bookkeeping
+- GST
+- Excel
+Projects
+Built a working project using Excel and bookkeeping and documented it for the team.",train,variant_wording
+E021,"Candidate reference: E021
+2 years of experience in industry.
+Skills
+- Linux
+- Kubernetes
+Projects
+Built a working project using Linux and K8s, which reduced manual work by 30%.",train,variant_wording
+E022,"Candidate reference: E022
+Worked for 1 years in a small team.
+Day to day I work with SQL and Python and Git.
+Projects
+Built a working project using SQL and Git and documented it for the team.",train,variant_wording
+E023,"Profile E023
+Worked for 2 years in a small team.
+Day to day I work with GST and Tally and Excel and maintaining ledgers.
+Projects
+Built a working project using Excel and GST used by 50 users.",train,variant_wording
+E024,"Profile E024
+Worked for 1 years in a small team.
+Skills
+- PostgreSQL
+- Java
+- Tally
+- Linux
+Education
+MBA in Human Resources, 2023",train,variant_wording
+E025,"Candidate reference: E025
+Worked for 6 months in a small team.
+Skills
+- Terraform
+- Jenkins
+- Linux
+- Machine Learning
+- SEO
+- AWS
+Projects
+Built a working project using ML and Jenkins used by 50 users.",train,variant_wording
+E026,"Candidate reference: E026
+Relevant experience: 1 years
+Skills: maintaining ledgers, Tally, Excel, GST, Kubernetes.
+Projects
+Built a working project using Kubernetes and Tally, which reduced manual work by 30%.",train,variant_wording
+E027,"Profile E027
+Worked for 6 months in a small team.
+Day to day I work with SQL and Excel and Content Writing and Google Analytics.
+Projects
+Built a working project using Google Analytics and Content Writing used by 50 users.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E028,"Anonymous candidate E028
+Worked for 8 years in a small team.
+Skills
+- PostgreSQL
+- PyTorch
+- GST",train,variant_wording
+E029,"Profile E029
+3 years of experience in industry.
+Day to day I work with Amazon Web Services and Networking and Docker and Linux.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E030,"Candidate reference: E030
+Relevant experience: 3 years
+Skills
+- Java
+- Git
+- PostgreSQL
+- GST
+- Docker
+- Power BI",train,variant_wording
+E031,"Candidate reference: E031
+Relevant experience: 1 years
+Skills: Kubernetes, Jenkins, Terraform, Linux.
+Projects
+Built a working project using Linux and Terraform used by 50 users.
+Education
+BSc Statistics, 2020",train,variant_wording
+E032,"Anonymous candidate E032
+8 years of experience in industry.
+Day to day I work with React and HTML and CSS and hiring and Java and Onboarding.
+Projects
+Built a working project using recruitment and Onboarding used by 50 users.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E033,"Profile E033
+3 years of experience in industry.
+Day to day I work with Jenkins and Kubernetes and Linux and Git and Tally and SEO.
+Projects
+Built a working project using SEO and Git and documented it for the team.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E034,"Profile E034
+2 years of experience in industry.
+Day to day I work with Git and Rest Api.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E035,"Candidate reference: E035
+Recent graduate.
+Skills: React, JavaScript, CSS, HTML.
+Projects
+Built a working project using React and JavaScript and documented it for the team.",train,plain
+E036,"Profile E036
+Worked for 6 years in a small team.
+Skills
+- Machine Learning
+- Python
+- Docker
+- Linux
+- GST
+Projects
+Built a working project using Linux and Docker and documented it for the team.",train,variant_wording
+E037,"Profile E037
+Worked for 2 years in a small team.
+Day to day I work with Tally and bookkeeping and GST and Excel and Python.
+Projects
+Built a working project using bookkeeping and GST used by 50 users.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E038,"Profile E038
+Worked for 1 years in a small team.
+Day to day I work with Git and PostgreSQL and Rest Api and Java and Content Writing and data visualization and Structured Query Language.",train,variant_wording
+E039,"Profile E039
+6 years of experience in industry.
+Skills: Onboarding, Payroll.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E040,"Candidate reference: E040
+Worked for 3 years in a small team.
+Skills
+- Jenkins
+- Linux
+- Terraform
+- Tally
+Currently planning to learn Kubernetes.",train,aspirational_skill|variant_wording
+E041,"Anonymous candidate E041
+Relevant experience: 2 years
+Skills: CSS, React, HTML, JavaScript.
+Projects
+Built a working project using React and HTML used by 50 users.
+Education
+Bachelor of Commerce, 2021",train,plain
+E042,"Anonymous candidate E042
+Worked for 2 years in a small team.
+Day to day I work with React and CSS and HTML and JavaScript and Power BI.
+Projects
+Built a working project using HTML and React used by 50 users.
+Education
+MBA in Human Resources, 2023",train,plain
+E043,"Anonymous candidate E043
+6 months of experience in industry.
+Skills: Statistics, SQL, Python, Py Torch, Kubernetes, Content Writing.
+Projects
+Built a working project using SQL and Statistics, which reduced manual work by 30%.
+Education
+BSc Statistics, 2020",train,variant_wording
+E044,"Anonymous candidate E044
+Worked for 6 months in a small team.
+Day to day I work with SEO.
+Currently planning to learn Excel.
+Projects
+Built a working project using SEO and documented it for the team.",train,aspirational_skill|variant_wording
+E045,"Anonymous candidate E045
+Relevant experience: 5 years
+Skills: Excel, SQL.
+Projects
+Built a working project using Microsoft Excel and SQL used by 50 users.",train,plain
+E046,"Anonymous candidate E046
+Worked for 6 years in a small team.
+Skills: SQL, data visualization, Payroll.
+Projects
+Built a working project using SQL and Payroll, which reduced manual work by 30%.",train,variant_wording
+E047,"Candidate reference: E047
+Worked for 4 years in a small team.
+Skills: Excel, Google Analytics, Content Writing, SEO, GST, SQL.
+Projects
+Built a working project using SEO and Excel, which reduced manual work by 30%.",train,variant_wording
+E048,"Profile E048
+3 years of experience in industry.
+Skills
+- PyTorch
+- Python
+- Machine Learning
+Projects
+Built a working project using Py Torch and Python, which reduced manual work by 30%.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E049,"Profile E049
+Worked for 1 years in a small team.
+Skills
+- Excel
+- React
+- Java
+Projects
+Built a working project using Excel and Java and documented it for the team.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E050,"Profile E050
+Relevant experience: 6 months
+Skills
+- bookkeeping
+- Excel
+- GST
+- Networking
+No experience with Tally yet.
+Projects
+Built a working project using GST and Excel and documented it for the team.",train,negated_skill|variant_wording
+E051,"Anonymous candidate E051
+Worked for 2 years in a small team.
+Day to day I work with GST and Tally and MS Excel.
+Education
+MBA in Human Resources, 2023",train,variant_wording
+E052,"Candidate reference: E052
+Worked for 6 months in a small team.
+Skills: Jenkins, Linux, HTML.
+Projects
+Built a working project using Jenkins and Linux used by 50 users.",train,variant_wording
+E053,"Candidate reference: E053
+Relevant experience: 2 years
+Skills: Excel, AWS, JavaScript.
+Projects
+Built a working project using Excel and AWS used by 50 users.
+Education
+BSc Statistics, 2020",train,plain
+E054,"Candidate reference: E054
+Worked for 1 years in a small team.
+Day to day I work with Py Torch and Docker and Machine Learning and Payroll.
+Projects
+Built a working project using Payroll and PyTorch used by 50 users.
+Education
+MBA in Human Resources, 2023",train,variant_wording
+E055,"Anonymous candidate E055
+Relevant experience: 1 years
+Skills: hiring, Onboarding, Excel, Payroll, Linux, Networking.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E056,"Anonymous candidate E056
+1 years of experience in industry.
+Skills: SEO, Excel, Content Writing, Google Analytics, Statistics.
+Projects
+Built a working project using Statistics and Google Analytics, which reduced manual work by 30%.",train,variant_wording
+E057,"Anonymous candidate E057
+Worked for 4 years in a small team.
+Skills
+- data visualization
+- SQL
+No experience with Excel yet.
+Education
+B.Tech in Computer Science, 2022",train,negated_skill
+E058,"Candidate reference: E058
+Worked for 2 years in a small team.
+Skills: Python, PyTorch, Machine Learning, Docker.
+Projects
+Built a working project using PyTorch and Machine Learning and documented it for the team.",train,variant_wording
+E059,"Candidate reference: E059
+2 years of experience in industry.
+Day to day I work with PyTorch and Python and Google Analytics and CSS.
+Projects
+Built a working project using CSS and Google Analytics, which reduced manual work by 30%.",train,variant_wording
+E060,"Candidate reference: E060
+2 years of experience in industry.
+Day to day I work with Excel and Tally and GST and bookkeeping and Content Writing and Rest Api and Terraform.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E061,"Candidate reference: E061
+Worked for 5 years in a small team.
+Day to day I work with Content Writing and Google Analytics.
+Projects
+Built a working project using Google Analytics and Content Writing and documented it for the team.",train,variant_wording
+E062,"Profile E062
+3 years of experience in industry.
+Day to day I work with SEO and Microsoft Excel.
+Projects
+Built a working project using Microsoft Excel and SEO and documented it for the team.",train,variant_wording
+E063,"Profile E063
+6 months of experience in industry.
+Skills
+- Microsoft Excel
+- SQL
+- PostgreSQL
+Projects
+Built a working project using SQL and PostgreSQL and documented it for the team.",train,variant_wording
+E064,"Profile E064
+Relevant experience: 4 years
+Day to day I work with PyTorch and Python and Excel and PostgreSQL.
+Projects
+Built a working project using Excel and PostgreSQL used by 50 users.",train,variant_wording
+E065,"Candidate reference: E065
+8 years of experience in industry.
+Skills
+- PostgreSQL
+- Rest Api
+- Git
+- Linux
+- Content Writing
+Projects
+Built a working project using Linux and Content Writing, which reduced manual work by 30%.
+Education
+BSc Statistics, 2020",train,variant_wording
+E066,"Profile E066
+2 years of experience in industry.
+Skills
+- Excel
+- SQL
+- data visualization
+- Onboarding
+- Machine Learning
+- Networking
+Projects
+Built a working project using Microsoft Excel and Onboarding and documented it for the team.
+Education
+BSc Statistics, 2020",train,variant_wording
+E067,"Anonymous candidate E067
+Relevant experience: 3 years
+Skills: recruitment, Excel.
+No experience with Onboarding yet.
+Projects
+Built a working project using Excel and recruitment used by 50 users.
+Education
+MBA in Human Resources, 2023",train,negated_skill
+E068,"Profile E068
+6 months of experience in industry.
+Day to day I work with Payroll and Onboarding and recruitment and HTML and PyTorch.",train,variant_wording
+E069,"Profile E069
+Relevant experience: 3 years
+Day to day I work with Docker and Linux and AWS and Networking.
+Projects
+Built a working project using Linux and Networking and documented it for the team.",train,variant_wording
+E070,"Candidate reference: E070
+1 years of experience in industry.
+Day to day I work with Git and Java and Rest Api and Payroll and HTML.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E071,"Profile E071
+1 years of experience in industry.
+Day to day I work with CSS and HTML and recruitment and Networking.
+Currently planning to learn React.
+Projects
+Built a working project using recruitment and Networking, which reduced manual work by 30%.
+Education
+Bachelor of Commerce, 2021",train,aspirational_skill|variant_wording
+E072,"Candidate reference: E072
+Relevant experience: 6 years
+Skills: PyTorch, ML, Docker, Python.
+Projects
+Built a working project using PyTorch and Python and documented it for the team.
+Education
+BSc Statistics, 2020",train,variant_wording
+E073,"Profile E073
+Relevant experience: 3 years
+Day to day I work with Payroll and recruitment and Excel and Docker and Rest Api.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E074,"Candidate reference: E074
+Worked for 6 years in a small team.
+Skills
+- Java
+- Postgres
+- Rest Api
+- bookkeeping
+Projects
+Built a working project using Rest Api and Java used by 50 users.",train,variant_wording
+E075,"Anonymous candidate E075
+Worked for 6 months in a small team.
+Skills: Google Analytics, SEO, Content Writing, Excel, CSS, Power BI.
+Projects
+Built a working project using CSS3 and Power BI and documented it for the team.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E076,"Anonymous candidate E076
+4 years of experience in industry.
+Skills
+- Python
+- Docker
+- ML
+- recruitment
+- Content Writing
+No experience with PyTorch yet.",train,negated_skill|variant_wording
+E077,"Anonymous candidate E077
+Relevant experience: 2 years
+Day to day I work with Python and SQL and Excel and Statistics and Tally and Google Analytics and Linux.
+Projects
+Built a working project using SQL and Google Analytics and documented it for the team.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E078,"Profile E078
+Worked for 2 years in a small team.
+Day to day I work with Excel and SQL and K8s.
+Projects
+Built a working project using Kubernetes and Excel used by 50 users.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E079,"Anonymous candidate E079
+Worked for 6 years in a small team.
+Skills: Onboarding, Excel, recruitment, Git, Java.
+Projects
+Built a working project using Git and recruitment, which reduced manual work by 30%.",train,variant_wording
+E080,"Candidate reference: E080
+2 years of experience in industry.
+Day to day I work with Google Analytics and Excel and Payroll.",train,variant_wording
+E081,"Candidate reference: E081
+Relevant experience: 2 years
+Skills: SQL, Excel, Python.
+Projects
+Built a working project using Python and MS Excel used by 50 users.",train,variant_wording
+E082,"Profile E082
+Fresher seeking a first role.
+Day to day I work with recruitment and Payroll and Excel and Onboarding.
+Projects
+Built a working project using Payroll and recruitment used by 50 users.",train,variant_wording
+E083,"Candidate reference: E083
+Relevant experience: 5 years
+Skills: Terraform, Kubernetes, Jenkins, Linux, Excel.
+Projects
+Built a working project using Jenkins and Excel used by 50 users.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E084,"Profile E084
+Worked for 6 years in a small team.
+Skills: React, CSS, HTML, GST, maintaining ledgers, Content Writing.",train,variant_wording
+E085,"Profile E085
+Worked for 2 years in a small team.
+Skills
+- HTML
+- React
+- CSS
+- Google Analytics
+- Statistics
+- Content Writing
+Education
+MBA in Human Resources, 2023",train,variant_wording
+E086,"Anonymous candidate E086
+3 years of experience in industry.
+Skills: JavaScript, CSS, recruitment.
+Projects
+Built a working project using JavaScript and recruitment and documented it for the team.",train,plain
+E087,"Anonymous candidate E087
+Worked for 8 years in a small team.
+Skills
+- Jenkins
+- JavaScript
+- recruitment
+- Content Writing
+No experience with Terraform yet.
+Education
+MBA in Human Resources, 2023",train,negated_skill|variant_wording
+E088,"Candidate reference: E088
+Recent graduate.
+Skills
+- Google Analytics
+- Excel
+- SEO
+- Java
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E089,"Profile E089
+Worked for 5 years in a small team.
+Skills
+- Docker
+- Machine Learning
+- JavaScript
+- CSS
+- Terraform
+No experience with PyTorch yet.
+Projects
+Built a working project using Terraform and Machine Learning and documented it for the team.",train,negated_skill|variant_wording
+E090,"Profile E090
+Worked for 6 months in a small team.
+Skills
+- Excel
+- Payroll
+- recruitment
+- Onboarding
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E091,"Candidate reference: E091
+6 months of experience in industry.
+Skills
+- Terraform
+- Linux
+- Kubernetes
+- CSS
+- GST
+- Jenkins
+Projects
+Built a working project using Jenkins and Linux and documented it for the team.",train,variant_wording
+E092,"Candidate reference: E092
+Relevant experience: 6 years
+Day to day I work with Docker and Networking and AWS and GST and SQL and Kubernetes.
+Projects
+Built a working project using Kubernetes and GST, which reduced manual work by 30%.
+Education
+MBA in Human Resources, 2023",train,variant_wording
+E093,"Candidate reference: E093
+Worked for 6 years in a small team.
+Skills: HTML, JavaScript, SQL.
+No experience with CSS yet.
+Education
+BSc Statistics, 2020",train,negated_skill
+E094,"Profile E094
+Relevant experience: 2 years
+Day to day I work with Terraform and Linux and Kubernetes and Networking.
+Projects
+Built a working project using K8s and Linux, which reduced manual work by 30%.",train,variant_wording
+E095,"Profile E095
+Relevant experience: 3 years
+Day to day I work with SQL and Excel and Docker and recruitment.
+Projects
+Built a working project using recruitment and Docker and documented it for the team.",train,variant_wording
+E096,"Anonymous candidate E096
+Worked for 1 years in a small team.
+Day to day I work with bookkeeping and Excel and GST and Tally and Structured Query Language.",train,variant_wording
+E097,"Profile E097
+1 years of experience in industry.
+Skills
+- Jenkins
+- PyTorch
+Projects
+Built a working project using PyTorch and Jenkins and documented it for the team.",train,variant_wording
+E098,"Profile E098
+Worked for 8 years in a small team.
+Skills
+- data visualization
+- PowerBI
+- SQL
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E099,"Anonymous candidate E099
+6 months of experience in industry.
+Skills: SQL, building charts, Excel, Power BI.
+Education
+MBA in Human Resources, 2023",train,variant_wording
+E100,"Anonymous candidate E100
+Worked for 1 years in a small team.
+Day to day I work with PostgreSQL and Git and Java and Rest Api.
+Projects
+Built a working project using Git and Java, which reduced manual work by 30%.",train,variant_wording
+E101,"Anonymous candidate E101
+Worked for 1 years in a small team.
+Skills
+- HTML
+- Statistics
+- GST
+Projects
+Built a working project using HTML5 and GST, which reduced manual work by 30%.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E102,"Profile E102
+1 years of experience in industry.
+Skills: AWS, Networking.
+Currently planning to learn Docker.
+Projects
+Built a working project using Networking and AWS and documented it for the team.",train,aspirational_skill|variant_wording
+E103,"Anonymous candidate E103
+Relevant experience: 5 years
+Day to day I work with React and JavaScript and HTML and K8s.
+Projects
+Built a working project using JavaScript and Kubernetes used by 50 users.",train,variant_wording
+E104,"Profile E104
+2 years of experience in industry.
+Skills: PostgreSQL, Networking.
+No experience with Rest Api yet.
+Projects
+Built a working project using PostgreSQL and Networking used by 50 users.",train,negated_skill|variant_wording
+E105,"Candidate reference: E105
+Worked for 1 years in a small team.
+Skills
+- Statistics
+- SQL
+- Docker
+- Java
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E106,"Candidate reference: E106
+Relevant experience: 1 years
+Skills: recruitment.
+Projects
+Built a working project using recruitment, which reduced manual work by 30%.
+Education
+BSc Statistics, 2020",train,plain
+E107,"Anonymous candidate E107
+Relevant experience: 6 years
+Skills
+- SQL
+- Excel
+- CSS3
+- Networking
+Currently planning to learn Power BI.",train,aspirational_skill|variant_wording
+E108,"Anonymous candidate E108
+Worked for 1 years in a small team.
+Skills: Python, ML.
+Projects
+Built a working project using Python and Machine Learning, which reduced manual work by 30%.",train,variant_wording
+E109,"Profile E109
+Worked for 4 years in a small team.
+Skills
+- Payroll
+- Onboarding
+- recruitment
+Projects
+Built a working project using Onboarding and Payroll and documented it for the team.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E110,"Candidate reference: E110
+1 years of experience in industry.
+Skills: JavaScript, HTML.
+Projects
+Built a working project using HTML and JavaScript used by 50 users.
+Education
+B.Tech in Computer Science, 2022",train,plain
+E111,"Candidate reference: E111
+Fresher seeking a first role.
+Day to day I work with Docker and Jenkins and Networking.
+No experience with Linux yet.",train,negated_skill|variant_wording
+E112,"Anonymous candidate E112
+Relevant experience: 6 years
+Skills: Machine Learning, Docker, PyTorch, Python.
+Projects
+Built a working project using PyTorch and Machine Learning used by 50 users.
+Education
+BSc Statistics, 2020",train,variant_wording
+E113,"Anonymous candidate E113
+Worked for 5 years in a small team.
+Skills: AWS, Docker, Content Writing.
+Currently planning to learn Linux.",train,aspirational_skill|variant_wording
+E114,"Candidate reference: E114
+Worked for 2 years in a small team.
+Skills: recruitment, Onboarding, Payroll, Microsoft Excel, JavaScript, Power BI, Networking.
+Projects
+Built a working project using Onboarding and recruitment used by 50 users.",train,variant_wording
+E115,"Profile E115
+8 years of experience in industry.
+Day to day I work with Docker and AWS and SEO and hiring.
+Currently planning to learn Networking.
+Projects
+Built a working project using Docker and SEO and documented it for the team.
+Education
+Bachelor of Commerce, 2021",train,aspirational_skill|variant_wording
+E116,"Anonymous candidate E116
+Worked for 8 years in a small team.
+Day to day I work with SQL and Onboarding.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E117,"Candidate reference: E117
+Relevant experience: 2 years
+Day to day I work with Content Writing and SEO and Google Analytics and Microsoft Excel and Linux.",train,variant_wording
+E118,"Candidate reference: E118
+Relevant experience: 2 years
+Skills
+- Linux
+- AWS
+- Docker
+- Networking
+Projects
+Built a working project using Linux and AWS and documented it for the team.",train,variant_wording
+E119,"Anonymous candidate E119
+2 years of experience in industry.
+Day to day I work with Docker and Python.
+Projects
+Built a working project using Python and Docker used by 50 users.",train,variant_wording
+E120,"Candidate reference: E120
+8 years of experience in industry.
+Skills: Kubernetes, Linux, Excel, Jenkins.
+No experience with Terraform yet.
+Projects
+Built a working project using Microsoft Excel and Jenkins, which reduced manual work by 30%.
+Education
+Bachelor of Commerce, 2021",train,negated_skill|variant_wording
+E121,"Candidate reference: E121
+1 years of experience in industry.
+Day to day I work with Content Writing and SEO and Google Analytics and Microsoft Excel and Linux and Kubernetes.
+Projects
+Built a working project using Google Analytics and Excel and documented it for the team.",train,variant_wording
+E122,"Anonymous candidate E122
+Relevant experience: 1 years
+Day to day I work with SQL and Python and Statistics and Docker.",train,variant_wording
+E123,"Anonymous candidate E123
+Worked for 3 years in a small team.
+Skills
+- hiring
+- Payroll
+- Onboarding
+Projects
+Built a working project using Onboarding and recruitment used by 50 users.",train,variant_wording
+E124,"Candidate reference: E124
+Recent graduate.
+Skills
+- Linux
+- Py Torch
+- Git
+Education
+MBA in Human Resources, 2023",train,variant_wording
+E125,"Profile E125
+3 years of experience in industry.
+Day to day I work with Kubernetes and Linux and Terraform and SQL.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E126,"Profile E126
+6 years of experience in industry.
+Skills
+- Git
+- Rest Api
+- Power BI
+- Terraform
+- CSS
+Projects
+Built a working project using Power BI and Terraform used by 50 users.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E127,"Candidate reference: E127
+1 years of experience in industry.
+Day to day I work with Structured Query Language and Excel and Python.
+Currently planning to learn Statistics.
+Projects
+Built a working project using Excel and Python and documented it for the team.
+Education
+B.Tech in Computer Science, 2022",train,aspirational_skill|variant_wording
+E128,"Profile E128
+Recent graduate.
+Skills
+- PostgreSQL
+- Rest Api
+- Tally",train,variant_wording
+E129,"Candidate reference: E129
+Relevant experience: 4 years
+Skills: Machine Learning, PyTorch, Terraform, Python, Java.
+Projects
+Built a working project using PyTorch and Java and documented it for the team.",train,variant_wording
+E130,"Anonymous candidate E130
+Fresher seeking a first role.
+Skills: JS, HTML, React, Onboarding, GST, Linux.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E131,"Profile E131
+3 years of experience in industry.
+Day to day I work with CSS3 and HTML and Kubernetes and Linux and Networking.
+Currently planning to learn JavaScript.
+Projects
+Built a working project using Networking and HTML, which reduced manual work by 30%.
+Education
+MBA in Human Resources, 2023",train,aspirational_skill|variant_wording
+E132,"Candidate reference: E132
+Relevant experience: 3 years
+Skills: Excel, Payroll, Java.
+No experience with recruitment yet.
+Projects
+Built a working project using Excel and Java used by 50 users.",train,negated_skill|variant_wording
+E133,"Anonymous candidate E133
+8 years of experience in industry.
+Day to day I work with SEO and Content Writing and Google Analytics and React and Docker and Git.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E134,"Anonymous candidate E134
+Recent graduate.
+Skills
+- Onboarding
+- Payroll
+- Excel
+- Google Analytics
+- AWS
+Currently planning to learn recruitment.",train,aspirational_skill|variant_wording
+E135,"Anonymous candidate E135
+2 years of experience in industry.
+Skills: SQL, Excel, Python, Statistics, Linux, PostgreSQL.",train,variant_wording
+E136,"Candidate reference: E136
+Relevant experience: 3 years
+Skills
+- Jenkins
+- Linux
+- Kubernetes
+- Terraform
+- Onboarding
+- CSS
+- ML
+Projects
+Built a working project using Kubernetes and CSS, which reduced manual work by 30%.",train,variant_wording
+E137,"Candidate reference: E137
+6 years of experience in industry.
+Skills
+- Py Torch
+- Python
+- Networking
+Projects
+Built a working project using PyTorch and Networking, which reduced manual work by 30%.",train,variant_wording
+E138,"Candidate reference: E138
+Recent graduate.
+Day to day I work with bookkeeping and Excel and Tally and JavaScript and Jenkins and SQL.
+No experience with GST yet.",train,negated_skill|variant_wording
+E139,"Candidate reference: E139
+Relevant experience: 6 months
+Skills
+- Jenkins
+- Microsoft Excel
+Currently planning to learn Kubernetes.",train,aspirational_skill|variant_wording
+E140,"Anonymous candidate E140
+8 years of experience in industry.
+Skills
+- Python
+- Excel
+- SQL
+- Networking
+- Rest Api
+- Docker
+Currently planning to learn Statistics.
+Projects
+Built a working project using Docker and Microsoft Excel and documented it for the team.",train,aspirational_skill|variant_wording
+E141,"Candidate reference: E141
+Relevant experience: 5 years
+Skills: AWS, Networking, Linux, PostgreSQL, Onboarding.
+Currently planning to learn Docker.
+Projects
+Built a working project using PostgreSQL and Linux and documented it for the team.",train,aspirational_skill|variant_wording
+E142,"Profile E142
+Relevant experience: 3 years
+Skills
+- Onboarding
+- Payroll
+- Excel
+Projects
+Built a working project using Excel and Payroll used by 50 users.",train,variant_wording
+E143,"Candidate reference: E143
+1 years of experience in industry.
+Skills
+- Linux
+- Docker
+- Networking
+- Amazon Web Services
+- Power BI
+- HTML
+Projects
+Built a working project using Networking and Linux, which reduced manual work by 30%.",train,variant_wording
+E144,"Anonymous candidate E144
+Worked for 5 years in a small team.
+Day to day I work with Excel and Power BI and Rest Api.
+Projects
+Built a working project using Rest Api and Excel and documented it for the team.
+Education
+MBA in Human Resources, 2023",train,variant_wording
+E145,"Profile E145
+Worked for 4 years in a small team.
+Skills: Postgres, Git, Java, Rest Api, SQL.
+Projects
+Built a working project using PostgreSQL and Git, which reduced manual work by 30%.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E146,"Profile E146
+Relevant experience: 2 years
+Day to day I work with GST and Excel and bookkeeping and Tally and PyTorch and Linux and Machine Learning.
+Projects
+Built a working project using Linux and GST and documented it for the team.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E147,"Profile E147
+Fresher seeking a first role.
+Day to day I work with Power BI.
+Projects
+Built a working project using Power BI used by 50 users.",train,plain
+E148,"Profile E148
+Relevant experience: 4 years
+Skills: bookkeeping, Tally, Excel, GST.
+Projects
+Built a working project using bookkeeping and Tally, which reduced manual work by 30%.
+Education
+BSc Statistics, 2020",train,variant_wording
+E149,"Candidate reference: E149
+2 years of experience in industry.
+Skills
+- bookkeeping
+- GST
+- AWS
+Currently planning to learn Excel.
+Projects
+Built a working project using bookkeeping and GST, which reduced manual work by 30%.",train,aspirational_skill|variant_wording
+E150,"Profile E150
+Relevant experience: 4 years
+Skills: React, CSS, HTML5, JavaScript, bookkeeping.
+Projects
+Built a working project using bookkeeping and JavaScript, which reduced manual work by 30%.",train,variant_wording
+E151,"Anonymous candidate E151
+8 years of experience in industry.
+Skills
+- Docker
+- Networking
+- Linux
+- AWS
+- SEO
+Projects
+Built a working project using Linux and Docker, which reduced manual work by 30%.
+Education
+MBA in Human Resources, 2023",train,variant_wording
+E152,"Profile E152
+6 months of experience in industry.
+Skills: PostgreSQL, Git, Rest Api, Payroll, Python.
+No experience with Java yet.
+Projects
+Built a working project using Payroll and Git and documented it for the team.",train,negated_skill|variant_wording
+E153,"Profile E153
+Worked for 3 years in a small team.
+Skills: CSS, JavaScript, React, Python.
+Projects
+Built a working project using CSS and Python, which reduced manual work by 30%.
+Education
+BSc Statistics, 2020",train,variant_wording
+E154,"Anonymous candidate E154
+Relevant experience: 5 years
+Skills
+- GST
+- bookkeeping
+- Microsoft Excel
+- Tally
+- Networking
+- Python
+Projects
+Built a working project using Tally and Python used by 50 users.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E155,"Profile E155
+Worked for 8 years in a small team.
+Day to day I work with Onboarding and Excel and Payroll and Power BI and Structured Query Language.
+Currently planning to learn recruitment.",train,aspirational_skill|variant_wording
+E156,"Profile E156
+Worked for 6 years in a small team.
+Skills
+- AWS
+- Docker
+- Networking
+- Python
+- HTML
+Projects
+Built a working project using Docker and Python used by 50 users.",train,variant_wording
+E157,"Anonymous candidate E157
+1 years of experience in industry.
+Skills
+- Tally
+- Excel
+- GST
+- bookkeeping
+Projects
+Built a working project using bookkeeping and Tally used by 50 users.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E158,"Anonymous candidate E158
+Recent graduate.
+Day to day I work with Structured Query Language and Excel and Python and Statistics and Google Analytics and Power BI.",train,variant_wording
+E159,"Profile E159
+6 months of experience in industry.
+Skills
+- SEO
+- Google Analytics
+- Microsoft Excel
+- Onboarding
+- CSS
+- Payroll
+Projects
+Built a working project using Excel and SEO and documented it for the team.",train,variant_wording
+E160,"Candidate reference: E160
+2 years of experience in industry.
+Skills: Excel, Python, SQL, Statistics, PyTorch, recruitment, Tally.
+Projects
+Built a working project using Python and Statistics used by 50 users.
+Education
+B.Tech in Computer Science, 2022",train,variant_wording
+E161,"Anonymous candidate E161
+Relevant experience: 4 years
+Skills: Statistics, SQL, Excel, Python, Machine Learning, Docker.
+Projects
+Built a working project using Structured Query Language and Machine Learning, which reduced manual work by 30%.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E162,"Candidate reference: E162
+Relevant experience: 2 years
+Skills: Power BI, data visualization, Git, K8s, React.
+Currently planning to learn SQL.
+Projects
+Built a working project using Kubernetes and Git and documented it for the team.
+Education
+B.Tech in Computer Science, 2022",train,aspirational_skill|variant_wording
+E163,"Candidate reference: E163
+4 years of experience in industry.
+Skills
+- SEO
+- Google Analytics
+- Content Writing
+- Excel
+- Kubernetes
+- PostgreSQL
+Education
+BSc Statistics, 2020",train,variant_wording
+E164,"Profile E164
+1 years of experience in industry.
+Day to day I work with Amazon Web Services and Docker and Networking and Linux.
+Projects
+Built a working project using Networking and Docker, which reduced manual work by 30%.
+Education
+Bachelor of Commerce, 2021",train,variant_wording
+E165,"Candidate reference: E165
+Worked for 3 years in a small team.
+Skills: Linux, Networking, Amazon Web Services, PostgreSQL, Content Writing, bookkeeping.
+No experience with Docker yet.
+Projects
+Built a working project using Linux and maintaining ledgers used by 50 users.",train,negated_skill|variant_wording
+E166,"Candidate reference: E166
+4 years of experience in industry.
+Skills
+- Excel
+- bookkeeping
+- GST
+- Kubernetes
+- Onboarding
+Currently planning to learn Tally.
+Projects
+Built a working project using Excel and K8s used by 50 users.
+Education
+B.Tech in Computer Science, 2022",train,aspirational_skill|variant_wording
+E167,"Profile E167
+5 years of experience in industry.
+Skills
+- Linux
+- K8s
+- Terraform
+- Jenkins
+- PyTorch
+- Git
+- Payroll",train,variant_wording
+E168,"Candidate reference: E168
+6 months of experience in industry.
+Skills: PostgreSQL, Rest Api, React, Amazon Web Services, Git.
+Projects
+Built a working project using AWS and Rest Api and documented it for the team.",train,variant_wording
+E169,"Profile E169
+Worked for 8 years in a small team.
+Day to day I work with Docker and Python and Py Torch and Linux.
+Education
+BSc Statistics, 2020",validation,variant_wording
+E170,"Anonymous candidate E170
+Relevant experience: 2 years
+Skills: Machine Learning, HTML, AWS, Docker.
+Currently planning to learn Python.
+Projects
+Built a working project using Docker and Machine Learning used by 50 users.
+Education
+B.Tech in Computer Science, 2022",validation,aspirational_skill|variant_wording
+E171,"Candidate reference: E171
+Worked for 2 years in a small team.
+Day to day I work with data visualization and Excel and SQL and Power BI and Jenkins and Rest Api and Docker.
+Education
+Bachelor of Commerce, 2021",validation,variant_wording
+E172,"Candidate reference: E172
+Relevant experience: 6 years
+Skills
+- bookkeeping
+- Excel
+- Tally
+- GST",validation,variant_wording
+E173,"Profile E173
+Recent graduate.
+Day to day I work with Docker and CSS.
+No experience with Python yet.
+Projects
+Built a working project using CSS and Docker used by 50 users.
+Education
+BSc Statistics, 2020",validation,negated_skill|variant_wording
+E174,"Profile E174
+4 years of experience in industry.
+Day to day I work with Excel and Statistics and Python and SQL and Content Writing and Git.
+Projects
+Built a working project using Git and Statistics used by 50 users.",validation,variant_wording
+E175,"Candidate reference: E175
+Worked for 8 years in a small team.
+Day to day I work with MS Excel and Power BI and Rest Api and Python and K8s.
+Projects
+Built a working project using Power BI and Kubernetes, which reduced manual work by 30%.
+Education
+MBA in Human Resources, 2023",validation,variant_wording
+E176,"Anonymous candidate E176
+Worked for 5 years in a small team.
+Day to day I work with Excel and Python and Statistics and JavaScript and Terraform.
+No experience with Structured Query Language yet.
+Projects
+Built a working project using Statistics and Terraform and documented it for the team.
+Education
+BSc Statistics, 2020",validation,negated_skill|variant_wording
+E177,"Candidate reference: E177
+Worked for 2 years in a small team.
+Skills: Jenkins.
+Projects
+Built a working project using Jenkins, which reduced manual work by 30%.
+Education
+BSc Statistics, 2020",validation,variant_wording
+E178,"Profile E178
+4 years of experience in industry.
+Skills: AWS, Linux, PostgreSQL, recruitment, Content Writing.
+Projects
+Built a working project using AWS and recruitment used by 50 users.
+Education
+BSc Statistics, 2020",validation,variant_wording
+E179,"Anonymous candidate E179
+Worked for 1 years in a small team.
+Skills: data visualization, Excel, SQL, maintaining ledgers, Statistics, GST.
+Currently planning to learn Power BI.",validation,aspirational_skill|variant_wording
+E180,"Anonymous candidate E180
+2 years of experience in industry.
+Skills: Linux, Docker, Networking, AWS, Content Writing.
+Projects
+Built a working project using Content Writing and Networking, which reduced manual work by 30%.",validation,variant_wording
+E181,"Candidate reference: E181
+Recent graduate.
+Day to day I work with Tally and Excel and bookkeeping and Payroll and React and AWS.
+Projects
+Built a working project using React and maintaining ledgers, which reduced manual work by 30%.
+Education
+BSc Statistics, 2020",validation,variant_wording
+E182,"Anonymous candidate E182
+6 years of experience in industry.
+Skills: AWS, Networking, Docker, PostgreSQL, Excel, Google Analytics.
+No experience with Linux yet.
+Projects
+Built a working project using Excel and Networking, which reduced manual work by 30%.",validation,negated_skill|variant_wording
+E183,"Profile E183
+Recent graduate.
+Skills: PostgreSQL, Java, Docker.
+Education
+BSc Statistics, 2020",validation,variant_wording
+E184,"Candidate reference: E184
+Fresher seeking a first role.
+Day to day I work with Linux and Kubernetes and Jenkins and Git.
+Projects
+Built a working project using Linux and Kubernetes, which reduced manual work by 30%.",validation,variant_wording
+E185,"Anonymous candidate E185
+Recent graduate.
+Skills
+- Tally
+- bookkeeping
+- Excel
+- Machine Learning
+- SQL
+- Terraform
+Education
+MBA in Human Resources, 2023",validation,variant_wording
+E186,"Candidate reference: E186
+Worked for 3 years in a small team.
+Skills
+- Onboarding
+- JavaScript
+Projects
+Built a working project using Onboarding and JavaScript used by 50 users.
+Education
+MBA in Human Resources, 2023",validation,variant_wording
+E187,"Profile E187
+Worked for 1 years in a small team.
+Skills
+- Onboarding
+- Excel
+- Payroll
+Education
+Bachelor of Commerce, 2021",validation,variant_wording
+E188,"Candidate reference: E188
+5 years of experience in industry.
+Day to day I work with SEO and Content Writing and Google Analytics and Git.
+No experience with Excel yet.",validation,negated_skill|variant_wording
+E189,"Anonymous candidate E189
+Worked for 3 years in a small team.
+Day to day I work with bookkeeping and GST and Tally and Excel.",validation,variant_wording
+E190,"Candidate reference: E190
+Worked for 2 years in a small team.
+Day to day I work with data visualization and SQL and SEO and Onboarding and Content Writing.
+Projects
+Built a working project using building charts and SEO and documented it for the team.
+Education
+MBA in Human Resources, 2023",validation,variant_wording
+E191,"Profile E191
+6 months of experience in industry.
+Skills: Google Analytics, Content Writing, SEO, Git, AWS.
+Currently planning to learn Excel.
+Projects
+Built a working project using Google Analytics and Content Writing used by 50 users.
+Education
+BSc Statistics, 2020",validation,aspirational_skill|variant_wording
+E192,"Candidate reference: E192
+Worked for 6 years in a small team.
+Day to day I work with MS Excel and building charts and Power BI and Structured Query Language.
+Projects
+Built a working project using data visualization and Power BI used by 50 users.",validation,variant_wording
+E193,"Candidate reference: E193
+Worked for 2 years in a small team.
+Skills: Java, PostgreSQL, Rest Api, Git, Docker, Python, CSS.
+Education
+B.Tech in Computer Science, 2022",validation,variant_wording
+E194,"Anonymous candidate E194
+Worked for 1 years in a small team.
+Day to day I work with Docker and PyTorch and Rest Api and Java.
+No experience with Python yet.
+Education
+B.Tech in Computer Science, 2022",validation,negated_skill|variant_wording
+E195,"Candidate reference: E195
+Worked for 1 years in a small team.
+Skills
+- Rest Api
+- HTML
+No experience with Java yet.
+Projects
+Built a working project using HTML and Rest Api and documented it for the team.",validation,negated_skill|variant_wording
+E196,"Anonymous candidate E196
+2 years of experience in industry.
+Day to day I work with PostgreSQL and Java and Rest Api and Power BI and Terraform.
+Projects
+Built a working project using PostgreSQL and Java used by 50 users.
+Education
+BSc Statistics, 2020",validation,variant_wording
+E197,"Candidate reference: E197
+3 years of experience in industry.
+Skills: Google Analytics, SEO, Terraform, JavaScript.
+Projects
+Built a working project using Terraform and SEO used by 50 users.",validation,variant_wording
+E198,"Anonymous candidate E198
+1 years of experience in industry.
+Day to day I work with Git and PostgreSQL and Rest Api and PowerBI.
+Projects
+Built a working project using PowerBI and PostgreSQL used by 50 users.
+Education
+B.Tech in Computer Science, 2022",validation,variant_wording
+E199,"Profile E199
+Worked for 6 years in a small team.
+Day to day I work with Kubernetes and HTML and Machine Learning and Power BI.
+Projects
+Built a working project using HTML5 and Kubernetes used by 50 users.
+Education
+BSc Statistics, 2020",validation,plain
+E200,"Anonymous candidate E200
+Relevant experience: 2 years
+Skills: MS Excel, Tally, GST.",validation,variant_wording
+E201,"Anonymous candidate E201
+Worked for 1 years in a small team.
+Skills
+- Payroll
+- Onboarding
+- recruitment
+- Tally
+- PyTorch
+Projects
+Built a working project using Payroll and Py Torch and documented it for the team.
+Education
+BSc Statistics, 2020",validation,variant_wording
+E202,"Profile E202
+5 years of experience in industry.
+Skills: PyTorch, Machine Learning, Docker, Python.
+Projects
+Built a working project using Docker and PyTorch used by 50 users.",validation,variant_wording
+E203,"Candidate reference: E203
+5 years of experience in industry.
+Skills: Python, SQL, Machine Learning, Tally, Linux.",validation,variant_wording
+E204,"Anonymous candidate E204
+Worked for 2 years in a small team.
+Skills
+- Postgres
+- Rest Api
+- Google Analytics
+- Statistics
+Projects
+Built a working project using PostgreSQL and Google Analytics, which reduced manual work by 30%.",validation,variant_wording
+E205,"Anonymous candidate E205
+Worked for 8 years in a small team.
+Day to day I work with Linux and Kubernetes and Terraform and Jenkins and Power BI.
+Education
+BSc Statistics, 2020",test,variant_wording
+E206,"Candidate reference: E206
+Worked for 4 years in a small team.
+Skills: Content Writing, Excel, SEO.",test,variant_wording
+E207,"Candidate reference: E207
+Recent graduate.
+Skills: Power BI, data visualization, SQL, Excel.
+Projects
+Built a working project using Power BI and SQL used by 50 users.",test,plain
+E208,"Profile E208
+6 years of experience in industry.
+Skills: Docker, HTML5, Linux.
+Education
+B.Tech in Computer Science, 2022",test,variant_wording
+E209,"Profile E209
+Worked for 1 years in a small team.
+Skills: Docker, Python, Machine Learning.
+No experience with Py Torch yet.
+Projects
+Built a working project using Python and Docker used by 50 users.",test,negated_skill|variant_wording
+E210,"Candidate reference: E210
+4 years of experience in industry.
+Day to day I work with Rest Api and PostgreSQL.
+No experience with Java yet.
+Education
+MBA in Human Resources, 2023",test,negated_skill|variant_wording
+E211,"Profile E211
+Relevant experience: 1 years
+Skills: Python, SQL, Excel, Statistics, Rest Api, HTML5, Power BI.
+Projects
+Built a working project using Python and Statistics and documented it for the team.
+Education
+MBA in Human Resources, 2023",test,variant_wording
+E212,"Anonymous candidate E212
+Worked for 4 years in a small team.
+Skills: Terraform, Tally, Power BI, SEO.
+Currently planning to learn Linux.
+Projects
+Built a working project using Tally and Terraform, which reduced manual work by 30%.",test,aspirational_skill|variant_wording
+E213,"Candidate reference: E213
+Relevant experience: 8 years
+Skills: Tally, Excel, Java, Rest Api, SEO.
+No experience with bookkeeping yet.",test,negated_skill|variant_wording
+E214,"Candidate reference: E214
+Recent graduate.
+Day to day I work with GST and Tally and Excel.
+Projects
+Built a working project using GST and Tally, which reduced manual work by 30%.",test,variant_wording
+E215,"Profile E215
+4 years of experience in industry.
+Day to day I work with Terraform and CSS.
+Currently planning to learn Linux.
+Education
+BSc Statistics, 2020",test,aspirational_skill|variant_wording
+E216,"Anonymous candidate E216
+Worked for 2 years in a small team.
+Skills: Excel, Git, Kubernetes.
+Currently planning to learn SQL.
+Projects
+Built a working project using Git and Excel and documented it for the team.
+Education
+MBA in Human Resources, 2023",test,aspirational_skill|variant_wording
+E217,"Candidate reference: E217
+Worked for 3 years in a small team.
+Skills: Tally, GST, Excel, Power BI.
+Currently planning to learn bookkeeping.
+Projects
+Built a working project using Excel and Tally and documented it for the team.",test,aspirational_skill|variant_wording
+E218,"Candidate reference: E218
+Relevant experience: 3 years
+Day to day I work with Onboarding and recruitment and Excel and Payroll and Power BI.
+Education
+B.Tech in Computer Science, 2022",test,variant_wording
+E219,"Anonymous candidate E219
+Relevant experience: 8 years
+Skills
+- CSS
+- React
+- HTML",test,plain
+E220,"Candidate reference: E220
+Worked for 8 years in a small team.
+Day to day I work with Excel and recruitment and data visualization and SQL.
+Projects
+Built a working project using data visualization and SQL used by 50 users.",test,plain
+E221,"Profile E221
+Fresher seeking a first role.
+Day to day I work with SQL and Java and Kubernetes and Payroll.
+Projects
+Built a working project using Java and Kubernetes and documented it for the team.
+Education
+MBA in Human Resources, 2023",test,variant_wording
+E222,"Anonymous candidate E222
+Relevant experience: 6 years
+Skills
+- SEO
+- Google Analytics
+- Content Writing
+- Power BI
+- Jenkins
+- SQL",test,variant_wording
+E223,"Anonymous candidate E223
+Recent graduate.
+Day to day I work with Excel and Onboarding and Linux and recruitment and Python.
+Projects
+Built a working project using MS Excel and Python and documented it for the team.
+Education
+MBA in Human Resources, 2023",test,variant_wording
+E224,"Candidate reference: E224
+1 years of experience in industry.
+Skills
+- PostgreSQL
+- Rest Api
+- Docker
+Projects
+Built a working project using Rest Api and PostgreSQL, which reduced manual work by 30%.
+Education
+BSc Statistics, 2020",test,variant_wording
+E225,"Profile E225
+Worked for 5 years in a small team.
+Skills: Payroll, Excel, Onboarding, Terraform, HTML, SEO.
+No experience with recruitment yet.
+Education
+MBA in Human Resources, 2023",test,negated_skill|variant_wording
+E226,"Profile E226
+3 years of experience in industry.
+Skills
+- Java
+- Git
+- PyTorch
+- Content Writing
+- Onboarding
+Projects
+Built a working project using PyTorch and Java used by 50 users.",test,variant_wording
+E227,"Profile E227
+3 years of experience in industry.
+Skills: Linux, K8s, Jenkins, Terraform, GST.",test,variant_wording
+E228,"Candidate reference: E228
+1 years of experience in industry.
+Skills: hiring, Onboarding, Payroll, Networking, Rest Api, Kubernetes.
+Projects
+Built a working project using hiring and Onboarding used by 50 users.
+Education
+MBA in Human Resources, 2023",test,variant_wording
+E229,"Anonymous candidate E229
+3 years of experience in industry.
+Skills
+- recruitment
+- Onboarding
+- Excel
+- Payroll
+- Java",test,variant_wording
+E230,"Candidate reference: E230
+Recent graduate.
+Skills: Rest Api, Java, SQL, data visualization.
+Projects
+Built a working project using SQL and Java, which reduced manual work by 30%.
+Education
+MBA in Human Resources, 2023",test,variant_wording
+E231,"Anonymous candidate E231
+Relevant experience: 8 years
+Skills: Content Writing, SEO, Google Analytics.",test,variant_wording
+E232,"Anonymous candidate E232
+6 years of experience in industry.
+Skills: Excel, SEO, Content Writing, Google Analytics.
+Projects
+Built a working project using Excel and SEO used by 50 users.
+Education
+B.Tech in Computer Science, 2022",test,variant_wording
+E233,"Anonymous candidate E233
+Worked for 6 months in a small team.
+Skills
+- Power BI
+- Excel",test,plain
+E234,"Candidate reference: E234
+Relevant experience: 3 years
+Skills
+- SEO
+- Excel
+- Google Analytics
+- Content Writing
+- GST
+- Payroll
+- HTML
+Projects
+Built a working project using Google Analytics and SEO and documented it for the team.
+Education
+BSc Statistics, 2020",test,variant_wording
+E235,"Anonymous candidate E235
+3 years of experience in industry.
+Skills: SQL, Excel, Python, CSS, Jenkins.
+Projects
+Built a working project using SQL and Jenkins and documented it for the team.",test,variant_wording
+E236,"Candidate reference: E236
+Relevant experience: 3 years
+Skills: Excel, bookkeeping, GST, SEO.
+Projects
+Built a working project using GST and bookkeeping, which reduced manual work by 30%.
+Education
+B.Tech in Computer Science, 2022",test,variant_wording
+E237,"Anonymous candidate E237
+4 years of experience in industry.
+Skills: Content Writing, Excel, Networking, Onboarding, HTML.
+Projects
+Built a working project using HTML and Content Writing and documented it for the team.
+Education
+BSc Statistics, 2020",test,variant_wording
+E238,"Candidate reference: E238
+3 years of experience in industry.
+Skills
+- Excel
+- Machine Learning
+- Payroll",test,variant_wording
+E239,"Candidate reference: E239
+Relevant experience: 8 years
+Skills
+- Machine Learning
+- PyTorch
+- Payroll
+- Content Writing
+Projects
+Built a working project using Payroll and Machine Learning and documented it for the team.",test,variant_wording
+E240,"Candidate reference: E240
+Worked for 2 years in a small team.
+Day to day I work with Docker and PyTorch and Excel and PostgreSQL.
+Projects
+Built a working project using PostgreSQL and Docker and documented it for the team.
+Education
+BSc Statistics, 2020",test,variant_wording

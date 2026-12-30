@@ -1,0 +1,4 @@
+Anonymous candidate R020
+Relevant experience: 3 years
+Skills: excel, css, react.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.

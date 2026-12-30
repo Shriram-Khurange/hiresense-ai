@@ -1,0 +1,4 @@
+Anonymous candidate R018
+Relevant experience: 4 years
+Skills: html, excel, css, react, networking.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.

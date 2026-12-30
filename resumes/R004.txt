@@ -1,0 +1,4 @@
+Anonymous candidate R004
+Relevant experience: 6 years
+Skills: networking, react, linux, excel, sql.
+Project: Built a documented internal tool and tested its behaviour with sample inputs.
